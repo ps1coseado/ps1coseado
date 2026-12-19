@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,50:141416,100:2A2A30&height=220&section=header&text=psicoseado&fontColor=E8E8EA&fontSize=62&fontAlignY=40&desc=PC%20Checking%20%C2%B7%20Digital%20Forensics&descColor=B9B9BF&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="psicoseado" />
+<img src="assets/banner.jpg" width="100%" alt="psicoseado" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=B9B9BF&center=true&vCenter=true&width=460&height=28&lines=Staff+%26+PC-Checking+Learner;Building+tools+for+repeatable+checks;Based+in+Puerto+Rico" alt="Typing animation" />
 
@@ -71,3 +71,4 @@ I mostly work on **PC Checking**, and on the small tools that make those checks 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A2A30,50:141416,100:0A0A0B&height=120&section=footer&text=PSICOSEADO%20%C2%B7%20PUERTO%20RICO&fontSize=16&fontColor=B9B9BF&fontAlignY=68" width="100%" alt="footer" />
+
