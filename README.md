@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ps1coseado/ps1coseado/main/assets
-/ea8a9fb544d94fe2f6175dc1eb7d651b.jpg" width="100%" alt="psicoseado" />
+<img src="https://raw.githubusercontent.com/ps1coseado/ps1coseado/main/assets/banner.jpg" width="100%" alt="psicoseado" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=B9B9BF&center=true&vCenter=true&width=460&height=28&lines=Staff+%26+PC-Checking+Learner;Building+tools+for+repeatable+checks;Based+in+Puerto+Rico" alt="Typing animation" />
 
