@@ -7,7 +7,6 @@
 <br/>
 
 <a href="https://discord.com/users/822397936980721674"><img src="https://img.shields.io/badge/Discord-ps1coseadoo-1C1C1F?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A0A0B" alt="Discord" /></a>
-<a href="https://github.com/ps1coseado"><img src="https://img.shields.io/badge/GitHub-ps1coseado-1C1C1F?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0B" alt="GitHub" /></a>
 <a href="https://namemc.com/profile/ps1coseado"><img src="https://img.shields.io/badge/NameMC-ps1coseado-1C1C1F?style=for-the-badge&logo=minecraft&logoColor=white&labelColor=0A0A0B" alt="NameMC" /></a>
 <a href="https://ps1coseado.github.io/"><img src="https://img.shields.io/badge/Portfolio-ps1coseado.github.io-1C1C1F?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0A0A0B" alt="Portfolio" /></a>
 
@@ -59,19 +58,6 @@ I mostly work on **PC Checking**, and on the small tools that make those checks 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | [**Scripts**](https://github.com/ps1coseado/Psicoseado-Scripts) | `PowerShell` | Windows PC-check scripts that cover the basic artifacts reviewed during a check. |
-
-<sub>More repositories at [github.com/ps1coseado](https://github.com/ps1coseado?tab=repositories).</sub>
-
-<br/>
-
-## Toolkit
-
-<img src="https://img.shields.io/badge/Python-1C1C1F?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0B" alt="Python" />
-<img src="https://img.shields.io/badge/PowerShell-1C1C1F?style=flat-square&logo=powershell&logoColor=white&labelColor=0A0A0B" alt="PowerShell" />
-<img src="https://img.shields.io/badge/JavaScript-1C1C1F?style=flat-square&logo=javascript&logoColor=white&labelColor=0A0A0B" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML-1C1C1F?style=flat-square&logo=html5&logoColor=white&labelColor=0A0A0B" alt="HTML" />
-<img src="https://img.shields.io/badge/Windows-1C1C1F?style=flat-square&logo=windows&logoColor=white&labelColor=0A0A0B" alt="Windows" />
-<img src="https://img.shields.io/badge/Git-1C1C1F?style=flat-square&logo=git&logoColor=white&labelColor=0A0A0B" alt="Git" />
 
 <br/>
 
