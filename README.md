@@ -1,9 +1,9 @@
-## About
+## About me
 
 ```yaml
-name:       psicoseado
-handle:     ps1coseado
-role:       Staff & PC-Checking Learner
+name:       psicoseado (
+handle:     ps1coseado (hooked & callingherlate)
+role:       Staff & PC-Checker 
 location:   Puerto Rico
 timezone:   AST (UTC-4)
 focus:      Digital Forensics
