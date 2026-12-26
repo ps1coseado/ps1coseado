@@ -1,22 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=B9B9BF&center=true&vCenter=true&width=460&height=28&lines=Staff+%26+PC-Checking+Learner;Building+tools+for+repeatable+checks;Based+in+Puerto+Rico" alt="Typing animation" />
-
-<br/>
-
-<a href="https://discord.com/users/822397936980721674"><img src="https://img.shields.io/badge/Discord-ps1coseadoo-1C1C1F?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A0A0B" alt="Discord" /></a>
-<a href="https://namemc.com/profile/ps1coseado"><img src="https://img.shields.io/badge/NameMC-ps1coseado-1C1C1F?style=for-the-badge&logo=minecraft&logoColor=white&labelColor=0A0A0B" alt="NameMC" /></a>
-<a href="https://ps1coseado.github.io/"><img src="https://img.shields.io/badge/Portfolio-ps1coseado.github.io-1C1C1F?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0A0A0B" alt="Portfolio" /></a>
-
-<br/><br/>
-
-<sub><i>“Anywhere can be paradise as long as you have the will to live.”</i></sub><br/>
-<sub>— Neon Genesis Evangelion</sub>
-
-</div>
-
-<br/>
-
 ## About
 
 ```yaml
